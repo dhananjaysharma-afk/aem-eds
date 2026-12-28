@@ -1,0 +1,61 @@
+.accordion details {
+  border: 1px solid #dadada;
+}
+
+.accordion details + details {
+  margin-top: 16px;
+}
+
+.accordion details p {
+  margin-bottom: 0.8em;
+}
+
+.accordion details summary {
+  position: relative;
+  padding: 16px 40px 16px 16px;
+  cursor: pointer;
+  list-style: none;
+  font-weight: 700;
+  transition: background-color 0.2s;
+}
+
+.accordion details summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion details summary::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 18px;
+  transform: translateY(-50%) rotate(135deg);
+  width: 8px;
+  height: 8px;
+  border: 2px solid;
+  border-width: 2px 2px 0 0;
+  transition: transform 0.2s;
+}
+
+.accordion details[open] summary::after {
+  transform: translateY(-50%) rotate(-45deg);
+}
+
+.accordion details summary:hover,
+.accordion details summary:focus-visible {
+  background-color: var(--light-color);
+}
+
+.accordion details summary p {
+  margin: 0;
+}
+
+.accordion details .accordion-item-body {
+  padding: 0 16px 16px;
+}
+
+/* Block variant example: authors add "(dark)" option to get .accordion.dark */
+.accordion.dark details {
+  background-color: var(--dark-color, #1a1a1a);
+  color: var(--background-color, #fff);
+  border-color: #444;
+}
