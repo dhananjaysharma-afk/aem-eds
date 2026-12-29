@@ -59,3 +59,16 @@
   color: var(--background-color, #fff);
   border-color: #444;
 }
+
+.block.accordion {
+  .accordion-item-image {
+    margin-top: 16px;
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      border-radius: 4px;
+    }
+  }
+}
